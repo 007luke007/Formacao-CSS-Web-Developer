@@ -1,0 +1,120 @@
+/* ==============================================
+   ESTILOS GERAIS
+   ============================================== */
+
+/* Reset básico e configuração do corpo */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* MUITO IMPORTANTE: Força a altura da página para 3000 pixels.
+       Isso garante que a barra de rolagem apareça, o que é 
+       necessário para testar o 'background-attachment: fixed'. */
+    height: 3000px; 
+    
+    background-color: #f0f0f0; /* Um fundo cinza claro para a página */
+}
+
+/* Estilo base para todas as nossas caixas de demonstração */
+.caixa {
+    /* Define uma altura fixa para nossos exemplos */
+    height: 400px; 
+    
+    /* Adiciona espaçamento interno (padding) e externo (margin) */
+    padding: 20px;
+    margin: 25px;
+    
+    /* Estilos visuais para a caixa */
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Sombra */
+    
+    /* Estilos para o texto dentro das caixas */
+    color: white;
+    font-size: 1.2em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Sombra no texto para facilitar a leitura */
+}
+
+/* Estilo para os blocos de 'recheio' que criam a rolagem */
+.recheio {
+    text-align: center;
+    font-size: 1.5em;
+    color: #555;
+    padding: 80px 0;
+}
+
+
+/* ==============================================
+   EXEMPLOS DE BACKGROUND
+   ============================================== */
+
+/* 1. Demonstração do background-color */
+.demo-cor {
+    background-color: #4A148C; /* Roxo escuro */
+}
+
+
+/* 2. Demonstração da propriedade abreviada (shorthand) */
+.demo-shorthand {
+    /* [cor] [imagem] [repetição] [posição] / [tamanho] */
+    background: #333 url('https://picsum.photos/id/1060/800/600') no-repeat center center / cover;
+    
+    /* O que cada parte faz:
+       #333: Cor de fundo (aparece se a imagem falhar).
+       url(...): A imagem que queremos usar.
+       no-repeat: A imagem não vai se repetir (não vai virar azulejo).
+       center center: A imagem ficará centralizada horizontalmente e verticalmente.
+       / cover: (Note a barra '/') Esta é a 'background-size'. 
+                'cover' faz a imagem preencher o container, 
+                mantendo a proporção, mesmo que corte as bordas.
+    */
+}
+
+
+/* 3. Demonstração do Efeito Parallax */
+.demo-parallax {
+    /* Usamos as propriedades separadas aqui para clareza */
+    background-image: url('https://picsum.photos/id/1043/1200/800');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    
+    /* ESTA É A PROPRIEDADE MÁGICA:
+       'fixed' faz com que a imagem de fundo fique "presa" na tela (viewport),
+       e não role junto com o elemento 'caixa'. Isso cria o efeito parallax. */
+    background-attachment: fixed;
+}
+
+
+/* 4. Demonstração de Múltiplos Fundos (Camadas) */
+.demo-camadas {
+    /* O CSS permite empilhar fundos. O primeiro da lista fica no TOPO. */
+    
+    background-image: 
+        /* Camada 1 (Topo): Um "logo" falso (um círculo branco) */
+        radial-gradient(circle, white 30px, transparent 31px),
+        
+        /* Camada 2 (Meio): Um padrão de listras (gradiente repetitivo) */
+        repeating-linear-gradient(
+            -45deg, 
+            rgba(0,0,0,0.2), 
+            rgba(0,0,0,0.2) 10px, 
+            transparent 10px, 
+            transparent 20px
+        ),
+        
+        /* Camada 3 (Fundo): Uma cor sólida (azul) */
+        linear-gradient(to bottom, #007bff, #0056b3);
+
+    /* Agora, definimos a repetição para CADA camada, na mesma ordem */
+    background-repeat: 
+        no-repeat,  /* O "logo" (círculo) não repete */
+        repeat,     /* As listras repetem (para preencher tudo) */
+        no-repeat;  /* A cor de fundo não precisa repetir */
+        
+    /* E definimos a posição para CADA camada */
+    background-position: 
+        center,     /* O "logo" (círculo) fica no centro */
+        top left,   /* As listras começam no topo esquerdo */
+        top left;   /* A cor de fundo também */
+}

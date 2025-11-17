@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens - Object-Fit</title>
+    <style>
+        div {
+            width: 200px;
+            height: 300px;
+            border: 5px solid blue;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+        
+        #fill {
+            object-fit: fill;
+        }
+        #contain {
+            object-fit: contain;
+        }
+        
+        #cover {
+            object-fit: cover;
+        }
+
+        #none {
+            object-fit: none;
+        }
+        
+        #escale-down {
+            object-fit: scale-down;
+        }
+    </style>
+</head>
+<body>
+    <h1>Propriedade <code>Object-Fit</code></h1>
+
+    <code>Object-Fit: fill</code> (Padrão)
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wFtsyISmyURVwjkr0pFUPVm_3OQ14dBksZOmynQGNbC2oGesMjF2kbazTX4DswzJMdQ&usqp=CAU" alt="" id="fill">
+    </div>
+    <hr>
+    <code>Object-Fit: contain</code>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wFtsyISmyURVwjkr0pFUPVm_3OQ14dBksZOmynQGNbC2oGesMjF2kbazTX4DswzJMdQ&usqp=CAU" alt="" id="contain">
+    </div>
+    <hr>
+    <code>Object-Fit: cover</code>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wFtsyISmyURVwjkr0pFUPVm_3OQ14dBksZOmynQGNbC2oGesMjF2kbazTX4DswzJMdQ&usqp=CAU" alt="" id="cover">
+    </div>
+    <hr>
+    <code>Object-Fit: none</code>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wFtsyISmyURVwjkr0pFUPVm_3OQ14dBksZOmynQGNbC2oGesMjF2kbazTX4DswzJMdQ&usqp=CAU" alt="" id="none">
+    </div>
+    <hr>
+    <code>Object-Fit: scale-down</code>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wFtsyISmyURVwjkr0pFUPVm_3OQ14dBksZOmynQGNbC2oGesMjF2kbazTX4DswzJMdQ&usqp=CAU" alt="" id="escale-down">
+    </div>
+</body>
+</html>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seletor de IDs (ID)</title>
+</head>
+<style>
+    /*
+        * SELETORES: definem em quais elementos nós vamos aplicar o CSS
+        * 1. Seletor de Tag/Tipo
+        * 2. Seletor de ID
+        * 3. Seletor de Classe
+        * 4. Seletor Universal
+        * 5. Seletor de Atributos
+    */
+    /* 2. SELETOR DE ID */
+    #texto-boas-vindas {
+        color: white;
+        background-color: red ;
+    }
+
+    #explicacao-seletores {
+        font-size: 20px;
+        font-weight: bold;
+        color: darkgreen;
+    }
+
+    #explicacao {
+        background-color: lightgray;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    #itens {
+        background: lightgreen;
+    }
+
+    #itens li {
+        background: violet;
+        font-style: italic;
+    }
+</style>
+<body>
+    <h1>SELETORES</h1>
+    <p id="texto-boas-vindas">Bem-Vindos</p>
+    <p id="explicacao-seletores">No CSS, nós possuimos os seletores por Tags (Tipos)</p>
+    <div id="explicacao">
+        <ul id="itens">
+            <li><b>Seletor por Tipo:</b>Busca elementos por uma tag HTML.</li>
+            <li><b>Seletor por ID:</b>Busca elementos através dp atributo "ID"</li>
+            <li><b>Seletor por Classe:</b>Busca elementos do atributo "class"></li>
+            <li><b>Seletor Universal:</b>Seleciona todos os elementos HTML.</li>
+            <li><b>Seletor de Atributos ([atrib]):</b>Seleciona elementos que possuem um atributo especifico em nosso documento HTML e conseguimos também buscar atributos com um valor especifico.</li>
+        </ul>
+    </div>
+</body>
+</html>

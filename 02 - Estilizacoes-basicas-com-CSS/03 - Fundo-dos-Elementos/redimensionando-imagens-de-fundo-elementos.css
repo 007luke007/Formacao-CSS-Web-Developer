@@ -1,0 +1,112 @@
+/* Estilo base para ambas as caixas */
+.caixa {
+    /* Define dimensões fixas para a caixa (contêiner) */
+    width: 400px;
+    height: 250px;
+    
+    /* Apenas para visualização */
+    border: 3px dashed black;
+    margin: 20px;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+    
+    /* Configurações de fundo comuns */
+    /* Usamos uma imagem retangular (paisagem) para o exemplo */
+    background-image: url('https://picsum.photos/id/1015/600/400');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* =================================================
+   EXEMPLO 1: background-size: cover (Cobrir)
+   =================================================
+*/
+#exemplo-cover {
+    /* 'cover' redimensiona a imagem para COBRIR totalmente o contêiner.
+      A proporção é mantida, mas a imagem é CORTADA para caber.
+    */
+    background-size: cover;
+}
+
+/* =================================================
+   EXEMPLO 2: background-size: contain (Conter)
+   =================================================
+*/
+#exemplo-contain {
+    /* 'contain' redimensiona a imagem para CABER inteiramente no contêiner.
+      A proporção é mantida, e a imagem NÃO é cortada.
+      Isso pode deixar ESPAÇO VAZIO nas laterais (letterboxing).
+    */
+    background-size: contain;
+    
+    /* Adicionamos uma cor de fundo para ver o espaço vazio que 'contain' deixa */
+    background-color: #333;
+}
+
+/* =================================================
+   EXEMPLO 3: background-size: X% (Tamanho em %)
+   =================================================
+*/
+
+/* 3. Exemplo de Tamanho Explícito (px) */
+#exemplo-tamanho {
+    /* Define um tamanho fixo (Largura x Altura) para a imagem de fundo */
+    background-size: 150px 100px;
+    
+    /* Usamos 'no-repeat' para que a imagem de 150x100 apareça só uma vez */
+    background-repeat: no-repeat;
+    
+    /* Fundo escuro para ver a imagem pequena */
+    background-color: #333;
+}
+
+/* =======================================================
+   EXEMPLO 4: background-size: X% e Y% (Tamanho em X% e Y)
+   =======================================================
+*/
+
+/* 4. Exemplo de Posição (X e Y) */
+#exemplo-x-y {
+    /* Primeiro, definimos um tamanho pequeno para a imagem */
+    background-size: 150px 100px;
+    background-repeat: no-repeat;
+    background-color: #333;
+    
+    /* Agora, usamos 'background-position' para movê-la.
+       'right top' alinha a imagem no canto superior direito.
+       (Você também pode usar pixels, ex: 'top 20px right 10px') */
+    background-position: right top;
+}
+
+
+/* =======================================================
+   EXEMPLO 5: background-size: camadas (Tamanho camadas)
+   =======================================================
+*/
+
+/* 5. Exemplo de Camadas (Múltiplos Fundos) */
+#exemplo-camadas {
+    /* O CSS permite empilhar fundos. O primeiro da lista fica NO TOPO.
+       Basta separar cada imagem por uma vírgula. */
+    
+    background-image: 
+        /* Camada 1 (Topo): Um logo (usando gradiente para simular) */
+        radial-gradient(circle, white 40px, transparent 41px),
+        
+        /* Camada 2 (Fundo): A imagem da paisagem */
+        url('https://picsum.photos/id/1015/600/400');
+
+    /* Também definimos as propriedades para CADA camada, na mesma ordem */
+    
+    background-position: 
+        center, /* O logo (círculo) fica no centro */
+        center; /* A paisagem fica no centro */
+        
+    background-repeat: 
+        no-repeat, /* O logo (círculo) não repete */
+        no-repeat; /* A paisagem não repete */
+
+    background-size:
+        auto,     /* O logo (círculo) fica em tamanho automático (82px) */
+        cover;    /* A paisagem cobre o fundo */
+}

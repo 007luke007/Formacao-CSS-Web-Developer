@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinador Descendente</title>
+    <style>
+        /*
+            Combinadores: Qual tipo de relação entre 2 seletores.
+            1 - Combinador Descendente (Espaço em branco)
+                - Seleciona todos os elementos que são descendentes de um determinado elemento.
+                - Exemplo: div p { color: blue; }
+                    - Seleciona todos os parágrafos (p) que estão dentro de uma div, 
+                      independentemente do nível de profundidade.
+            2 - Combinador Filho (>)
+                - Seleciona apenas os elementos que são filhos diretos de um determinado elemento.
+                - Exemplo: div > p { color: red; }
+                    - Seleciona apenas os parágrafos (p) que são filhos diretos de uma div. 
+            3 - Combinador Irmão Adjacente (+)
+                - Seleciona um elemento que é imediatamente precedido por outro elemento.
+                - Exemplo: div + p { color: green; }
+                    - Seleciona o primeiro parágrafo (p) que vem imediatamente após uma div.
+            4 - Combinador Irmão Geral (~)
+                - Seleciona todos os elementos que são precedidos por um determinado elemento, 
+                  não necessariamente de forma imediata.
+                - Exemplo: div ~ p { color: orange; }
+                    - Seleciona todos os parágrafos (p) que vêm após uma div, 
+                      independentemente de quantos outros elementos estejam entre eles.
+            [SELETOR] [COMBINADOR] [SELETOR]     
+        */
+
+        /* 1- Combinador Descendente */
+
+        .fundo-verde li {
+            background: lightgreen;
+        }
+
+        .fundo-azul li {
+            background: lightblue;
+        }
+
+        li {
+            color: red;
+        }
+
+        .fundo-verde #sublista-01 li {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li class="fundo-verde" id="lista-01">
+            <div>Item 1</div>
+                <ul id="sublista-01">
+                    <li>Subitem A</li>
+                    <li>Subitem B</li>
+                </ul>
+        </li>
+        <li class="fundo-verde" id="lista-02">
+            <div>Item 2</div>
+                <ul id="sublista-02">
+                    <li>Subitem A</li>
+                    <li>Subitem B</li>
+                </ul>
+        </li>
+        <li class="fundo-azul" id="lista-03">
+            <div>Item 3</div>
+                <ul id="sublista-03">
+                    <li>Subitem A</li>
+                    <li>Subitem B</li>
+                </ul>
+        </li>
+    </ul>
+</body>
+</html>

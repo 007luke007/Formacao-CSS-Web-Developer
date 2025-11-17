@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinadores - Combinador Filho</title>
+    <style>
+        /*
+            Combinadores: Qual tipo de relação entre 2 seletores.
+            1 - Combinador Descendente (Espaço em branco)
+                - Seleciona todos os elementos que são descendentes de um determinado elemento.
+                - Exemplo: div p { color: blue; }
+                    - Seleciona todos os parágrafos (p) que estão dentro de uma div, 
+                      independentemente do nível de profundidade.
+            2 - Combinador Filho (>)
+                - Seleciona apenas os elementos que são filhos diretos de um determinado elemento.
+                - Exemplo: div > p { color: red; }
+                    - Seleciona apenas os parágrafos (p) que são filhos diretos de uma div. 
+            3 - Combinador Irmão Adjacente (+)
+                - Seleciona um elemento que é imediatamente precedido por outro elemento.
+                - Exemplo: div + p { color: green; }
+                    - Seleciona o primeiro parágrafo (p) que vem imediatamente após uma div.
+            4 - Combinador Irmão Geral (~)
+                - Seleciona todos os elementos que são precedidos por um determinado elemento, 
+                  não necessariamente de forma imediata.
+                - Exemplo: div ~ p { color: orange; }
+                    - Seleciona todos os parágrafos (p) que vêm após uma div, 
+                      independentemente de quantos outros elementos estejam entre eles.
+            [SELETOR] [COMBINADOR] [SELETOR]     
+        */
+        /* Combinando varios seletores */
+
+        /* .fundo-verde span + p {
+            background: lightgreen;
+        } */
+
+        .fundo-verde p ~ p {
+            background: darkgreen;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="fundo-verde">
+        <p>Elemento 01</p>
+        <p>Elemento 02</p>
+        <span>
+            <p>Elemento 03</p>
+            <p>Elemento 04</p>
+        </span>
+        <p>Elemento 05</p>
+        <p>Elemento 06</p>
+    </div>
+</body>
+</html>

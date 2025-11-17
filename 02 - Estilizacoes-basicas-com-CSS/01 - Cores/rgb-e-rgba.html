@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB e RGBA</title>
+    <style>
+        body {
+            background: black;
+        }
+        
+        li {
+            background: aqua;
+        }
+        #pre-definidas {
+            color: darkmagenta;
+        }
+
+        #current-color {
+            color: orange;
+            border: 2px solid currentColor;
+        }
+
+        #rgb {
+            color: rgb(255, 255, 255);
+            background: rgb(100%, 50%, 12%); 
+        }
+
+        #rgba {
+            color: rgba(201, 162, 162, 0.562); /* R, G, B, alpha (transparencia) (0.0 ate 1.0) */
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Cores</h1>
+    <p>Existem várias formas de definimos cores utilizando o CSS. Elas são:</p>
+    <ul>
+        <li id="pre-definidas">Cores Pré-definidas</li>
+        <li id="current-color">Palavra-chave "Currentcolor"</li>
+        <li id="hex">Haxadecimal</li>
+        <li id="hex-transparencia">Haxadecimal com Transparência</li>
+        <li id="rgb">RGB</li>
+        <li id="rgba">RGB com Transparência</li>
+        <li id="hsl">HSL</li>
+        <li id="hsla">HSL com Transparência</li>
+    </ul>
+    
+</body>
+</html>

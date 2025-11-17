@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hexadecimal</title>
+    <style>
+        li {
+            background: aqua;
+        }
+        #pre-definidas {
+            color: darkmagenta;
+        }
+
+        #current-color {
+            color: orange;
+            border: 2px solid currentColor;
+        }
+
+        #rgb {
+            color: rgb(255, 255, 255);
+            background: rgb(100%, 50%, 12%); 
+        }
+
+        #rgba {
+            color: rgba(201, 162, 162, 0.562); /* R, G, B, alpha (transparencia) (0.0 ate 1.0) */
+        }
+
+        #hex {
+            color: #FFFFFF; /* Branco */
+            background: #FF5733; /* Laranja */
+        }
+
+        #hexa-transparencia {
+            color: #3498DB80; /* Azul com 50% de transparência */
+            background: #2ECC7180; /* Verde com 50% de transparência */
+        }
+
+        #hsl {
+            color: hsl(240, 100%, 50%); /* Azul */
+            background: hsl(120, 100%, 50%); /* Verde */
+        }
+
+        #hlsa {
+            color: hsla(240, 100%, 50%, 0.5); /* Azul com 50% de transparência */
+            background: hsla(120, 100%, 50%, 0.5); /* Verde com 50% de transparência */
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Cores</h1>
+    <p>Existem várias formas de definimos cores utilizando o CSS. Elas são:</p>
+    <ul>
+        <li id="pre-definidas">Cores Pré-definidas</li>
+        <li id="current-color">Palavra-chave "Currentcolor"</li>
+        <li id="hex">Haxadecimal</li>
+        <li id="hex-transparencia">Haxadecimal com Transparência</li>
+        <li id="rgb">RGB</li>
+        <li id="rgba">RGB com Transparência</li>
+        <li id="hsl">HSL</li>
+        <li id="hsla">HSL com Transparência</li>
+    </ul>
+    
+</body>
+</html>
